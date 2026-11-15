@@ -432,7 +432,7 @@
 </style>
 </head>
 <body>
-<div style="position:fixed;top:0;left:0;right:0;z-index:9999;background:#2b2b2b;color:#fff;font-size:12px;text-align:center;padding:4px 8px;">確認用ページ（まだ公開していません・申込は送られません）v4.7</div>
+<div style="position:fixed;top:0;left:0;right:0;z-index:9999;background:#2b2b2b;color:#fff;font-size:12px;text-align:center;padding:4px 8px;">確認用ページ（まだ公開していません・申込は送られません）v4.8・申込締切入り。締切後の表示は ?preview_closed=1 で確認</div>
 <!-- ===== 画面1 ファーストビュー ===== -->
 <header class="fv">
   <div class="fv-in">
@@ -581,6 +581,7 @@
     <ul class="specs">
       <li><b>問題：</b>全130問</li>
       <li><b>出題：</b>オーガニック専門家コースの全21講座から</li>
+      <li><b>お申し込み：</b>12月13日（日）23時59分（日本時間）まで</li>
       <li><b>使える期間：</b><span class="hl">お申し込みから1年間</span>（2026年11月にお申し込みの場合、2027年4月・8月の試験にも使えます）</li>
       <li><b>使い方：</b>スマホで。いつもの動画視聴ポータルに、メールアドレスと6桁のコードでログイン</li>
       <li><b>ついていないもの：</b>授業・個別の質問対応（ドリルだけの商品です）</li>
@@ -642,6 +643,7 @@
     <details><summary>スライドのどこに戻ればいいか分かりません。</summary><div class="ans">間違えた問題には、戻る場所を1か所表示します。講座番号と項目を見て、まずそこだけ見直してください。</div></details>
     <details><summary>パソコンが苦手です。</summary><div class="ans">スマートフォンから使えます。いつもご覧いただいている動画視聴ポータルサイトに表示されますので、メールアドレスと6桁のコードでログインして、画面上で問題を選んで解いていきます。</div></details>
     <details><summary>12月に試験を受けなくても使えますか？</summary><div class="ans">はい。ドリルは購入から1年間使えます。認定試験は年3回（2027年は4月・8月・12月開催）ありますので、今回購入すると来年の試験の準備がじっくりできます。</div></details>
+    <details><summary>いつまで申し込めますか？</summary><div class="ans">12月13日（日）23時59分（日本時間）までです。認定試験のお申し込みの締め切りと同じ日です。<br>ドリルは、お申し込みから1年間使えます。2027年の試験に向けて使いたい方も、この日までにお申し込みいただければ、そこから1年間お使いいただけます。</div></details>
     <details><summary>認定試験と、このドリルの申し込みは別ですか？</summary><div class="ans">別です。このページは、試験対策ドリルのお申し込みページです。認定試験には、別途お申し込みが必要です。お申し込み後の画面でも、認定試験のお申し込みページ（<a href="https://iob.bio/organicexpertcourse/exam-apply.html" data-cta="exam-link" target="_blank" rel="noopener">こちら</a>）をご案内します。</div></details>
   </div>
 </section>
@@ -715,6 +717,7 @@
       <ul class="dots"><li>自分が分かっているところ</li><li>曖昧なところ</li><li>読み違えやすいところ</li><li>迷いやすいところ</li></ul>
       <p>一つずつ確かめてから、試験に向かってほしいと思っています。<br><b>ご案内が届いたら、その夜の5問から始めましょう。</b></p>
     <p style="font-size:14px;background:#FFF8E1;border-radius:8px;padding:10px 12px;">※8週間 試験対策講座を受けている方は、ドリルが含まれているので、お申し込みは不要です。</p>
+    <p class="dl-note" style="font-size:14.5px;font-weight:700;margin:10px 0 0;">お申し込みは、12月13日（日）23時59分（日本時間）までです。<br><span style="font-weight:400">ドリルは、お申し込みから1年間使えます。</span></p>
     <form id="applyForm" novalidate>
       <div class="hp"><label>website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
       <div class="field">
@@ -758,6 +761,12 @@
       <p>振込先のご案内を、メールでお送りします。届いたメールに、日本の銀行口座とドイツの法人口座のどちらをご希望かを、ご返信ください。</p>
       <p>メールが届かないときは、迷惑メールのフォルダもご確認ください。それでも見つからないときは、school@iob.bio までお知らせください。</p>
       <p>試験のお申し込みがまだの方は、<a href="https://iob.bio/organicexpertcourse/exam-apply.html" target="_blank" rel="noopener">こちらから</a>どうぞ（12月13日 23時59分まで）。</p>
+    </div>
+    <div class="ok" id="closedBox">
+      <div class="ti">ドリルのお申し込みは締め切りました</div>
+      <p>12月13日（日）23時59分（日本時間）で、お申し込みの受け付けを終えました。</p>
+      <p>すでにお申し込みの方は、お申し込みから1年間、そのままお使いいただけます。</p>
+      <p>ご質問は、school@iob.bio までお知らせください。</p>
     </div>
     <div class="ok" id="fallback">
       <div class="ti">フォームを送信できませんでした</div>
@@ -836,11 +845,26 @@
     update();
   })();
 
+  /* ▼ 申込締切（2026-11-15 本人決定）：12/13（日）23:59 日本時間。12/14 0:00からフォームを閉じる（受付GAS側でも止める）
+     確認用：?preview_closed=1 で締切後の表示を見られる */
+  var DEADLINE = Date.parse("2026-12-14T00:00:00+09:00");
+  function isClosed(){ return Date.now() >= DEADLINE || /[?&]preview_closed=1/.test(location.search); }
+  function showClosed(){
+    form.style.display = "none";
+    ["payRedirect", "bankDone", "fallback"].forEach(function(id){ document.getElementById(id).style.display = "none"; });
+    document.getElementById("closedBox").style.display = "block";
+    [].slice.call(document.querySelectorAll(".dl-note")).forEach(function(el){ el.style.display = "none"; });
+    [].slice.call(document.querySelectorAll('a.cta[href="#apply"], #stickyCta a')).forEach(function(a){ a.textContent = "お申し込みは締め切りました"; });
+    var st = document.getElementById("stickyCta"); if (st) st.parentNode.removeChild(st);
+  }
+  if (isClosed()) showClosed();
+
   /* ▼ 申込：記録（氏名・地域・メール・支払い方法・流入元・押したボタン）→ 決済ページへ */
   var errBox = document.getElementById("formErr");
   function showErr(m){ errBox.textContent = m; errBox.style.display = "block"; }
   form.addEventListener("submit", function(e){
     e.preventDefault();
+    if (isClosed()) { showClosed(); return; }
     errBox.style.display = "none";
     var sub = e.submitter;
     var method = sub ? sub.getAttribute("data-method") : "";
