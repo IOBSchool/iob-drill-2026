@@ -401,135 +401,116 @@
   }
 
   .today{margin-top:10px !important;font-weight:700;color:var(--orange-dark) !important;font-size:14.5px;}
+  /* ===== v4.6 組み替え（2026-11-14）===== */
+  .fv h1{font-size:clamp(30px,8.6vw,48px);line-height:1.5;margin-top:16px;}
+  .fv h1 .k{font-size:1em;padding:.02em .12em;margin:0;}
+  .fv .cta{font-size:15px;padding:17px 12px;letter-spacing:0;}
+  .s-white + .s-white{border-top:1px solid var(--tan-line);}
+  .s .photo{margin:6px 0 30px;}
+  .s .voices{margin:22px 0 26px;}
+  .s .voice .vb{flex:1;min-width:0;}
+  .s p.by-s{font-size:12.5px;margin:-8px 0 14px;text-align:right;line-height:1.7;color:var(--brown-mid);}
+  .shots3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:26px 0 30px;}
+  .shots3 a{display:block;border:4px solid #2b1d14;border-radius:14px;overflow:hidden;box-shadow:0 8px 18px rgba(43,29,20,.22);}
+  .shots3 img{display:block;width:100%;}
+  ul.specs{list-style:none;display:grid;gap:10px;margin:6px 0 10px;}
+  ul.specs li{background:#fff;border:1px solid var(--tan-line);border-radius:14px;padding:14px 16px;font-size:15.5px;line-height:1.85;color:var(--brown);box-shadow:0 2px 10px rgba(61,42,30,.05);}
+  ul.specs li b{color:var(--orange-dark);}
+  ul.specs li.plain{background:transparent;border:0;box-shadow:none;padding:2px 6px;font-size:14.5px;color:var(--brown-mid);}
+  ul.specs li.plain b{color:var(--ink);}
+  .s .prices .pcard .rg{font-size:14.5px;color:var(--ink);}
+  .s .prices .pcard .pr small{display:block;font-family:"Noto Sans JP",sans-serif;font-size:13px;line-height:1.7;margin-top:2px;}
+  .s .steps3 div{font-size:15.5px;line-height:1.7;align-items:flex-start;}
+  .s .steps3 p{margin:0;font-size:15.5px;font-weight:700;line-height:1.7;color:var(--ink);}
+  .s .letter p.last{margin-bottom:0;}
+  .s .cta{margin:26px auto 6px;}
+  .s p.after-cta{text-align:center;font-size:13.5px;color:var(--brown-mid);margin:8px 0 0;line-height:1.8;}
+  .s p.after-cta a{color:var(--blue-dark);font-weight:700;}
+  .s .tcards p{margin-bottom:0;}
+  .s .quote.plain{background:#fff;}
 </style>
 </head>
 <body>
-
-<!-- ===== ファーストビュー ===== -->
+<!-- ===== 画面1 ファーストビュー ===== -->
 <header class="fv">
   <div class="fv-in">
     <div>
       <div class="fv-eyebrow">オーガニック専門家コース　認定試験対策ドリル</div>
-      <div class="fv-catch"><span class="nw">「たぶん」</span>が<span class="nw">「だから」</span>になる</div>
-      <h1><span class="nw"><span class="q"><span class="nw">「なんで？」</span></span>と聞かれても、</span><br><span class="nw"><span class="k">根拠まで</span><span class="j">自信</span>を持って</span><br><span class="nw">話せる自分へ。</span></h1>
-      <p class="sub"><b>一度受けて、届かなかった方も。</b></p>
-      <a class="cta" href="#apply" data-cta="fv">毎晩5問で確かめる（お申し込み）</a>
-      <p style="font-size:13px;margin-top:12px;color:#fff;">※全130問は順次公開中です。11月23日に全問そろう予定です。</p>
+      <h1><span class="nw">「たぶん」</span>が<br><span class="nw"><span class="k">「だから」</span></span>になる</h1>
+      <p class="sub"><b>全部を読み直す前に、まず1問。<br>毎日5問からで大丈夫です。</b></p>
+      <a class="cta" href="#try" data-cta="fv-try">このページで、実際の1問を解いてみる</a>
     </div>
   </div>
 </header>
 
-<!-- 後半の写真（2026-11-02夜 本人「後半写真がなくて文字が続いて疲れる」・Unsplash無料・商用可）: https://unsplash.com/photos/8CGOX7oSMbI / https://images.unsplash.com/photo-1755406119760-b25a39a5ac87 / https://unsplash.com/photos/ChsnZBAX6wA / https://unsplash.com/photos/11-15cYOiQc / https://images.unsplash.com/photo-1792736945966-d0c23e426648 -->
-<!-- 写真の出どころ（Unsplash・無料ライセンス・2026-11-02本人OKで取り込み／2枚は本人指示で差し替え＝https://unsplash.com/photos/N2jYeU3pWOA ・ https://unsplash.com/photos/8hjLx__u9OQ）: https://images.unsplash.com/photo-1737041314398-1af4218a9890 / https://images.unsplash.com/photo-1456324504439-367cee3b3c32 / https://images.unsplash.com/photo-1567925034354-b1d753b4ba24 / https://images.unsplash.com/photo-1633940907831-945322bc60f3 / https://images.unsplash.com/photo-1589911790668-47af9f58a575 -->
-<!-- ===== 本文 v2（2026-11-02 LPデザインの型_正本 v1 で作り直し・文言は本人確定版のまま） ===== -->
-
-<!-- ===== 一度受けたからこそ ===== -->
-<section class="s s-white" id="moment">
+<!-- ===== 画面2 もう一度、受けようと考えている方へ ===== -->
+<section class="s s-white" id="again">
   <div class="wrap">
-    <div class="head"><span class="label">もう一度、受けようと思っている方へ</span>
-      <h2>一度受けたからこそ、<br>次はどう勉強したらいいのか<br>分からない</h2></div>
-    <p class="c">もう一度、12月の認定試験を<br>受けようと思っている。</p>
-    <p class="c">講座は、最後まで見ました。<br>スライドも、手元にあります。</p>
-    <p class="c">でも、前回のことを思い出すと、<br>少し手が止まってしまう。</p>
+    <div class="head"><h2>もう一度、<br>受けようと考えている方へ</h2></div>
+    <p class="c">一度受けて、思うようにいかなかった。<br>気づけば、しばらくたっている。</p>
+    <p class="c"><b>「もう時間も経ってるし、<br>受けられないのかな」</b></p>
+    <p class="c">そう思ったまま、<br>手が止まっていませんか。</p>
+    <p class="c"><span class="hl">時間がたっていても、<br>認定試験はまた受けられます。</span></p>
     <div class="photo"><img src="img/stock/photo-1525242312917-46deb5e194dd.jpg" alt="明るい部屋で本を読む女性" loading="lazy"></div>
-    <ul class="qcards">
-      <li>知識が足りなかったのかな。</li>
-      <li>それとも、問題文の意味をちゃんと読み取れていなかったのかな。</li>
-      <li><span class="nw">「正しいものを選びなさい」</span>だったのか、<span class="nw">「誤っているものを</span><wbr><span class="nw">選びなさい」</span>だったのか。途中で頭の中がこんがらがった。</li>
-      <li><span class="nw">「これ、引っかけなのかな」</span>と考えすぎた問題もあった。</li>
-    </ul>
-    <div class="punch">もう一度受けたい。<br><span class="hl">今度は受かりたい。</span><br>でも、どこからやり直せばいいのかが<br>分からない。</div>
+    <p>8週間 試験対策講座の最初の授業で、受講生の方がこう話してくれました。</p>
+    <div class="voices"><div class="voice"><i class="av"></i><div class="vb"><span class="nw">「例えば第2章だけでも、</span><br><span class="nw">255ページあるんですよ。</span><br><span class="nw">…結局、どこを勉強</span><br>したらいいんだろう。」</div></div></div>
+    <div class="punch"><span class="tag">どこから手をつければいいのかが、分からない。</span></div>
+    <p class="c">一度受けた方から、私はこの声を<br>何度も聞いてきました。</p>
   </div>
 </section>
 
-<section class="s s-cream" id="voices">
+<!-- ===== 画面3 ドリルを使って、こう変わっていきました ===== -->
+<section class="s s-orange" id="change">
   <div class="wrap">
-    <p class="c">試験対策の講座中も、<br>スクール生からはこんな声が出ていました。</p>
-    <div class="voices">
-      <div class="voice"><i class="av"></i><div class="vb"><span class="nw">「ど</span>う勉強してたらいいのかが<br>分からなかっ<span class="nw">た」</span></div></div>
-    </div>
-    <p class="c"><b><span class="hl">どこを復習すればいいのか分からない。</span></b></p>
-    <p class="c">これは、これまで何人もの方から<br>聞いてきたことです。</p>
+    <div class="head"><h2>ドリルを使って、<br>こう変わっていきました</h2></div>
+    <p class="c">同じ講座の、11月の授業での声です。</p>
+    <div class="voices"><div class="voice"><i class="av"></i><div class="vb"><span class="nw">「前回試験を受けた時は、</span><br>全然分からないって<br>思ってたんですけど、<br>…ドリルを解いていくと、<br>今回は割と解けるな、<br>という感覚があって。」</div></div></div>
+    <div class="photo"><img src="img/stock/photo-1633940907831-945322bc60f3.jpg" alt="窓辺で書きものをする女性" loading="lazy"></div>
+    <div class="punch"><b><span class="tag">間違えたら、戻る場所が1か所だけ出ます。</span></b></div>
+    <p class="c">全部を読み直さなくていい。<br>戻るのは、自分がつまずいた所だけです。</p>
+    <p>ドリルを使い始めた日の授業で、もう一人の受講生はこう言っていました。</p>
+    <div class="voices"><div class="voice r"><i class="av"></i><div class="vb">「確信を持って、<br>お伝えできるようになりたい」</div></div></div>
+    <div class="quote plain"><p>目の前の目標は、<br>試験に合格すること。</p><p>その先で、お客さまに<br><span class="nw">「なんでですか？」</span><br>と聞かれる日が来ます。</p><p>そのとき<br><span class="nw">「そう決まっているから」</span><br>ではなく、<br><span class="nw">「それはね……」</span>と<br><b>自分の言葉で話せる。</b></p><p>私は、そこまでを目指しています。</p></div>
   </div>
 </section>
 
-<!-- ===== せっかくもう一度受けるなら ===== -->
-<section class="s s-white" id="plan">
+<!-- ===== 画面4 ドリルを買わなくても、今日から試してほしいこと ===== -->
+<section class="s s-white" id="tryfree">
   <div class="wrap">
-    <div class="head"><span class="label">全部を読み直さなくていい</span>
-      <h2>せっかくもう一度受けるなら、<br>今度は<span class="nw">「何をやればいいか」</span>が<br>分かる状態で</h2></div>
-    <p class="c">認定試験のために、講座のスライドを<br>全部、最初から読み直そう。<br>そう思っても、なかなか進みませんよね。</p>
-    <div class="trio">
-      <div><span class="ic">📚</span>勉強範囲は、<br>かなりの量があります。</div>
-      <div><span class="ic">🏠</span>仕事もあるし、<br>家のこともあります。</div>
-      <div><span class="ic">🌀</span>どこが分かっていて、どこが曖昧なのかが自分でも分からないまま全部を見直すのは、本当に大変です。</div>
-    </div>
-    <div class="voices"><div class="voice"><i class="av"></i><div class="vb"><span class="nw">「テ</span>キストが大量なので、<br>どこを振り返ったらいいかが<br>書いてあるのは<br><span class="nw"><span class="hl">とてもありがたい</span>」</span><br><small style="color:var(--brown-mid);font-size:12px;">― A.D.さん（8週間 試験対策講座で、実際にドリルを使った受講生）</small></div></div></div>
-    <p class="c">だからこのドリルは、この順番にしました。</p>
-    <div class="steps3">
-      <div><span>1</span>問題を解く</div>
-      <div><span>2</span>自分のつまずきを知る</div>
-      <div><span>3</span>必要なところだけ戻る</div>
-    </div>
-    <div class="demo"><span class="demo-l">実際の画面です</span>
-      <div class="phone"><video src="img/drill/demo.mp4" poster="img/drill/demo-poster.jpg" autoplay muted loop playsinline preload="none" aria-label="ドリルを解いて、答え合わせをして、まちがえた問題と足跡を見るまでの画面"></video></div>
-    </div>
-    <div class="ba2">
-      <div class="b"><small>いままで</small><span class="nw">「何</span>から勉強したらいいか<br>分からな<span class="nw">い」</span></div>
-      <div class="arr">▼</div>
-      <div class="a"><small>これから</small><span class="nw">「今</span>日はここを<br>確かめればい<span class="nw">い」</span></div>
-    </div>
+    <div class="head"><h2>ドリルを買わなくても、<br>今日から試してほしいこと</h2></div>
+    <p class="c"><b>どんな勉強でも、使えます。</b></p>
+    <div class="photo"><img src="img/stock/photo-1567925034354-b1d753b4ba24.jpg" alt="スマホを見る女性" loading="lazy"></div>
+    <ol class="ncards">
+      <li>問題文を読んだら、まず<span class="nw">「正しいもの」</span>を選ぶのか<span class="nw">「誤っているもの」</span>を選ぶのかを確かめる。</li>
+      <li>正解しても、ほかの選択肢がなぜ違うのか、ひと言で言ってみる。</li>
+      <li>自信がなかった所に、印をつけておく。見直すのは、そこから。</li>
+    </ol>
+    <p class="c">この3つのうち、<span class="hl">2つ目と3つ目は、</span><br><span class="hl">スマホの画面でできるように</span>しました。</p>
   </div>
 </section>
 
-<!-- ===== ドリルのしくみ ===== -->
-<section class="s s-yellow" id="how-it-works">
+<!-- ===== 画面5 このドリルでは ===== -->
+<section class="s s-white" id="drill-is">
   <div class="wrap">
-    <div class="head"><span class="label">このドリルのしくみ</span>
-      <h2><span class="nw">「間違えた」</span>で終わらせない、<br><span class="nw"><span class="big-n">4つ</span>のしくみ</span></h2></div>
-    <div class="photo"><img src="img/stock/photo-1456324504439-367cee3b3c32.jpg" alt="ノートに書き込む手元" loading="lazy"></div>
-    <div class="feat2" id="history"><div class="fh"><span class="fno">しくみ<b>01</b></span><h3><span class="nw">「間違えた」</span>だけでなく、<br><span class="nw">「どう間違えたか」</span>が残ります</h3></div>
-      <a class="shot" href="img/drill/f-history.jpg" target="_blank" rel="noopener" data-cta="shot-f-history"><img src="img/drill/f-history.jpg" alt="私の足跡の画面（1回目と2回目の答え）" loading="lazy"></a>
-      <div class="inbox"><ul class="dots"><li>自分が選んだ答えが残ります。何度でも解き直せるので、1回目に何を選んだのか、最後にはどう答えられるようになったのかを見比べられます。</li><li><span class="nw">「こ</span>れは合っていると思うけど、ちょっと迷<span class="nw">う」</span>問題には、<span class="nw">「迷った」</span>を付けておけます。あとで、迷った問題だけをまとめて見直せます。</li></ul></div>
-      <p>自分はどんな問題で迷うのか、どんな言葉だと読み違えやすいのか、どんなときに考えすぎてしまうのか。</p>
-      <p><span class="hl">そこに気づけると、試験対策がぐっと進みます。</span></p>
+    <div class="head"><h2>このドリルでは</h2></div>
+    <ol class="ncards">
+      <li><b>合っていたのに<span class="nw">「なんとなく」</span>だった所が<span class="hl">見えてきます。</span></b><br>どの選択肢にも<span class="nw">「なぜ○か」</span><span class="nw">「なぜ×か」</span>が出ます。</li>
+      <li><b>間違えたら、見直す講座番号と項目が<span class="hl">1か所だけ</span>出ます。</b><br>そこだけ戻って、また解きます。</li>
+      <li><b><span class="nw">「迷った」</span>印が残ります。</b><br>迷った問題だけ、あとでまとめて見直せます。</li>
+    </ol>
+    <div class="shots3">
+      <a href="img/drill/a-question.jpg" target="_blank" rel="noopener" data-cta="shot-a-question"><img src="img/drill/a-question.jpg" alt="問題の画面" loading="lazy"></a>
+      <a href="img/drill/b-answer.jpg" target="_blank" rel="noopener" data-cta="shot-b-answer"><img src="img/drill/b-answer.jpg" alt="答え合わせの画面" loading="lazy"></a>
+      <a href="img/drill/c-back.jpg" target="_blank" rel="noopener" data-cta="shot-c-back"><img src="img/drill/c-back.jpg" alt="戻る場所の表示" loading="lazy"></a>
     </div>
-    <div class="feat2" id="why"><div class="fh"><span class="fno">しくみ<b>02</b></span><h3>正解した問題も、<br><span class="nw">「なぜ？」</span>まで確認します</h3></div>
-      <a class="shot" href="img/drill/b-answer.jpg" target="_blank" rel="noopener" data-cta="shot-b-answer"><img src="img/drill/b-answer.jpg" alt="答え合わせの画面" loading="lazy"></a>
-      <p>選んだ選択肢だけでなく、選ばなかった選択肢も含めて、<span class="hl">すべてに</span><br><span class="hl"><span class="nw">「なぜ○なのか」</span><wbr><span class="nw">「なぜ×なのか」</span></span><br><span class="hl">の理由が出ます。</span></p>
-      <p>答えが合っていても、<span class="nw">「なんとなくこれだと思った」</span>のなら、まだ少し不安が残りますよね。</p>
-      <p>私が大事にしているのは、全部解けることに加えて、<span class="nw">「なぜこの答えになるのか」</span>を説明できることです。</p>
-    </div>
-    <div class="feat2" id="back"><div class="fh"><span class="fno">しくみ<b>03</b></span><h3>間違えたら、<br>戻る場所は1か所だけ</h3></div>
-      <a class="shot" href="img/drill/c-back.jpg" target="_blank" rel="noopener" data-cta="shot-c-back"><img src="img/drill/c-back.jpg" alt="戻る場所の表示" loading="lazy"></a>
-      <div class="inbox"><ul class="dots"><li>間違えた問題には、<br><b><span class="hl">講座の何番の、どの項目に戻ればいいか</span></b>を、<br>1か所だけ表示します。</li><li><b>全部を読み直す必要はありません。</b><br>必要なところだけ戻って、読んだら、<br>また問題を解いてみてください。</li><li>それでも同じところで迷うなら、<br><b><span class="hl">知識が曖昧なのか、</span></b><br><b><span class="hl">問題文の読み方で引っかかっているのか、</span></b><br>自分でも少しずつ分かってきます。</li></ul></div>
-      <p><span class="nw">「どこから見ていいか</span><wbr><span class="nw">分からない」</span><br>という声は、本当によく聞きます。</p>
-      <p><b>でも、<span class="hl">やることが分かれば、</span><br>きっとみなさんできます。</b></p>
-    </div>
-    <div class="feat2" id="direction"><div class="fh"><span class="fno">しくみ<b>04</b></span><h3>1問ごとに、<br><span class="nw">「問いの向き」</span>から確認します</h3></div>
-      <a class="shot" href="img/drill/a-question.jpg" target="_blank" rel="noopener" data-cta="shot-a-question"><img src="img/drill/a-question.jpg" alt="問題の画面" loading="lazy"></a>
-      <p>本番の試験では、<br><span class="nw">「正しいものを選びなさい」</span><br><span class="nw">「誤っているものを</span><wbr><span class="nw">選びなさい」</span><br>という問題文を、<br><b><span class="hl">自分で読み取らなくてはいけません。</span></b></p>
-      <p>この向きを取り違えると、<br>知識が合っていても<br><b><span class="hl">答えが逆になります。</span></b></p>
-      <div class="inbox"><span class="pt">ドリルでは</span>
-        <ul class="dots"><li>問題文の下に<br><span class="nw">「正しいものに○をつけます」</span><br>などと、<b><span class="hl">その問題が何を求めているのか</span></b>を<br>書いています。</li><li><b>本番には、この補助はありません。</b><br>だから練習のあいだは、<br><span class="nw">「今回は正しいもの」</span><br><span class="nw">「今回は誤っているもの」</span><br>と<b><span class="hl">毎回確かめてください。</span></b></li><li>繰り返すうちに、<br><b>問いの向きを読むことにも</b><br><b>慣れていきます。</b></li></ul></div>
-    </div>
-        <div class="quote"><p>目の前の目標は、<br>もちろん試験に合格すること。</p><p>でもその先では、<br>お客さまや生徒さんから<br><span class="nw">「なんでですか？」</span><br>と聞かれる日が来ます。</p><p>そのときに<br><span class="nw">「そう決まっているから」</span><br>と答えるのではなく、<br><span class="nw">「それはね……」</span><br>と<b><span class="hl">自分の言葉で話せる。</span></b></p><p>そこまでを目指しています。</p></div>
+    <p class="c"><b>この下で、実際の1問を解けます。</b></p>
   </div>
 </section>
 
-<!-- ===== ある夜の5問 ===== -->
-<section class="s s-white" id="how">
+<!-- ===== 画面6 実際の1問 ===== -->
+<section class="s s-yellow" id="try-sec">
   <div class="wrap">
-    <div class="head"><span class="label">使い方のイメージ</span>
-      <h2><span class="nw">ある夜の<span class="big-n">5</span>問</span></h2></div>
-    <div class="photo tall"><img src="img/stock/photo-1567925034354-b1d753b4ba24.jpg" alt="スマホを見る女性" loading="lazy"></div>
-    <p class="c lead">たとえば、夕ごはんのあと。<br>スマホを開いて、今日は5問。</p>
-    <div class="night2">
-      <div><b>読む</b><p>まず問題文を読んで、<br><span class="nw">「今</span>日は、正しいものを<br>選ぶ問題だ<span class="nw">な」</span><br>と確認します。</p></div>
-      <div><b>解く</b><p>答えを選んで、合っていたらそれで終わりにせず、ほかの選択肢がなぜ違うのかも読みます。</p></div>
-      <div><b>印</b><p>迷った問題には、<br><span class="nw">「迷った」</span>を付けます。</p></div>
-      <div><b>戻る</b><p>間違えたら、表示された場所だけスライドに戻ります。そこを読んだら、今日はおしまい。</p></div>
-    </div>
+    <div class="head"><h2>実際の1問</h2></div>
     <div class="mini" id="try">
       <div class="mini-h"><span class="demo-l">実際の問題です</span>
         <p class="mini-lead">実際に、解いてみてください。</p>
@@ -570,114 +551,123 @@
   draw();
 })();
 </script>
-    <p class="c">こうした問題が、<span class="hl">全部で130問</span>あります。</p>
-    <a class="cta" href="#apply" data-cta="mid">毎晩5問で確かめる（お申し込み）</a>
+    <p class="note">※ドリルでは、問題の下に<span class="nw">「正しいものに○をつけます」</span>など、何を選ぶ問題かを書いています。本番の試験には、この表示はありません。練習のうちに、問題文から読み取る力をつけてください。</p>
+    <a class="cta" href="#apply" data-cta="try-under">認定試験対策ドリルを申し込む</a>
+    <p class="after-cta">価格と中身は、このページの下の方にあります。8週間 試験対策講座を受けている方は、もう使えるので購入は不要です。</p>
   </div>
 </section>
 
-<!-- ===== 知識がないから解けない、とは限りません ===== -->
-<section class="s s-dark" id="reason">
+<!-- ===== 画面7 使った受講生の声 ===== -->
+<section class="s s-white" id="voices-used">
   <div class="wrap">
-    <div class="head"><span class="label">つまずく理由は、知識だけではない</span>
-      <h2>知識がないから解けない、<br>とは限りません</h2></div>
-    <p class="c">試験対策の講座中には、<br>こんな声も出ていました。</p>
+    <div class="head"><h2>使った受講生の声</h2></div>
+    <div class="photo"><img src="img/stock/photo-1456324504439-367cee3b3c32.jpg" alt="ノートに書き込む手元" loading="lazy"></div>
     <div class="voices">
-      <div class="voice"><i class="av"></i><div class="vb"><span class="nw">「最</span>初、正しいものを丸してました。<br>途中で、あれ、違う違うってなって<br>逆にしまし<span class="nw">た」</span></div></div>
-      <div class="voice r"><i class="av"></i><div class="vb"><span class="nw">「やっぱり国語力ですかね」</span></div></div>
-      <div class="voice"><i class="av"></i><div class="vb"><span class="nw">「引</span>っかけかな、とか<br>考えちゃいまし<span class="nw">た」</span></div></div>
+      <div class="voice"><i class="av"></i><div class="vb">「テキストが大量なので<br><span class="hl">どこを振り返ったらいいかが<br>書いてる</span>のは<br>とてもありがたいです。」</div></div>
+      <div class="voice r"><i class="av"></i><div class="vb">「ドリルを解いて、合ってた、はい次、<br>じゃなくって、…合ってた<br>1つ1つの回答がすごく良くって、<br>そこを読んでいくことで、<br>より頭の中に入ってくるなというのを<br>改めて実感しました。」</div></div>
     </div>
-    <p class="c">問題の日本語が<br>読み取れているのか分からない。</p>
-    <p class="c">もちろん、覚えていないことはあります。<br>もう一度確認したほうがいい知識もあります。</p>
-    <p class="c"><b>でも、つまずく理由は<br>それだけではないんです。</b></p>
-    <div class="quote"><p><span class="nw">「問</span>いが何を求めているかを、<br>きちんと理解する<br>練習をしてほし<span class="nw">い」</span></p><span class="by">― 試験対策の講座で、私が何度も伝えていること</span></div>
-    <ol class="ncards">
-      <li><span class="nw">「正しいもの」</span>を選ぶのか、<span class="nw">「誤っているもの」</span>を選ぶのか。<br>ここを逆に読むと、知識があっても答えは逆になってしまいます。</li>
-      <li>言葉をなんとなくイメージで読んだり、数字を見て<span class="nw">「これは引っかけかな」</span>と勘繰ったり。</li>
-      <li>パッと見た印象で選んでしまうことも<span class="nw">ありますよね。</span></li>
-    </ol>
-    <div class="punch">でも、この試験は、<br><span class="tag">そんなに意地悪な試験ではありません。</span></div>
-    <p>大切なのは、一度落ち着いて<span class="nw">「こ</span>の問いは、何を聞いているんだろ<span class="nw">う」</span>と読むこと。</p>
-    <p>そして、何度解いても同じところで引っかかるなら、自分のクセに気づくことです。</p>
-    <div class="voices">
-      <div class="voice"><i class="av me"></i><div class="vb"><span class="nw">「私</span>はこの言い回しになると<br>読み違えやすいんだ<span class="nw">な」</span></div></div>
-      <div class="voice r"><i class="av me"></i><div class="vb"><span class="nw">「数</span>字が出てくると<br>考えすぎるんだ<span class="nw">な」</span></div></div>
-    </div>
-    <p class="c"><b>日本語の読み取りは、<br>慣れで変わる部分があります。</b></p>
-    <p>前回うまくいかなかったからといって、同じ勉強をもう一度最初から繰り返す必要はありません。</p>
-    <p class="c">まずは、自分がどこでつまずいているのかを知る。<br>そこからで大丈夫です。</p>
+    <p class="by-s">― 8週間 試験対策講座の受講生お二人<br>（10〜11月の授業で・話し言葉を、意味を変えずに一部整えています）</p>
+    <p class="note">※お二人は、ドリルと講師の授業（8週間 試験対策講座）を一緒に使っています。<br>授業なしで使う方は、まずこのページの1問から試してみてください。</p>
   </div>
 </section>
 
-<!-- ===== 一度受けて届かなかった方へ ===== -->
-<section class="s s-orange" id="retry">
+<!-- ===== 画面8 ドリルの中身 ===== -->
+<section class="s s-white" id="contents">
   <div class="wrap">
-    <div class="head"><span class="label">一度受けて、届かなかった方へ</span>
-      <h2>一度落ちたからといって、<br>全部を知らなかったわけでは<br>ありません</h2></div>
-    <div class="affirm">一度落ちたことは、<br>あなたにとって、<br><span class="hl">むしろ正解です。</span></div>
-    <p class="c">ほかの人より何倍も多く、<br>学ぶ時間と機会を<br>もらえたからです。</p>
-    <p class="c">天から与えられた機会だと、<br>私は思います。<br><b>私だったら、何度でも受けます。</b></p>
-    <p class="c">だから、落ちたまま<br>終わらせるのは、<br>本当にもったいないと思うんです。</p>
-    <p class="c">でも、何度も受けるのは、<br>心が折れることですよね。</p>
-    <p class="c">だからこそ、このドリルを、<br>あなたの仲間として<br>使ってほしいんです。</p>
-    <p class="c">一人で抱えこまなくて大丈夫です。<br>このドリルが、<br>いつでも一緒にいます。</p>
-    <div class="photo"><img src="img/stock/photo-1633940907831-945322bc60f3.jpg" alt="窓辺で書きものをする女性" loading="lazy"></div>
-    <p class="c">どこで点を落としたのか。<br>前回は、それが自分でも<br>分からなかったかもしれません。</p>
-    <div class="chips3"><span>知識だったのか</span><span>読み違いだったのか</span><span>迷って答えを<br>変えてしまったのか</span></div>
-    <a class="shot" href="img/drill/e-filter.jpg" target="_blank" rel="noopener" data-cta="shot-e-filter"><img src="img/drill/e-filter.jpg" alt="まちがえた・迷ったで問題を選ぶ画面" loading="lazy"></a>
-    <p>だから次は、ただもう一度勉強するのでなく、<span class="hl">自分がどこでつまずく人なのかを知ってから受けてほしい</span>んです。</p>
-    <p>このドリルは、そのためにも使ってほしいと思っています。</p>
-    <div class="voices"><div class="voice"><i class="av"></i><div class="vb"><span class="nw">「今</span>回は絶対に必達で<br>合格できるようにした<span class="nw">い」</span></div></div></div>
-    <p>試験対策の場でも、そんな言葉が出ています。その気持ちは、よく分かります。</p>
-    <p>ただ、私は<span class="nw">「こ</span>のドリルをやれば絶対に合格しま<span class="nw">す」</span>とは言えません。試験だからです。</p>
-    <div class="punch">でも、せっかく<br>もう一度受けるなら、<br>次は、自分がどこで<br>つまずく人かを知ってから、<br>試験の日を<br>迎えてほしいんです。</div>
-    <p class="c">自分の曖昧なところと、つまずき方を<br>一つずつ確かめてから、<br>臨んでほしいと思っています。</p>
-  </div>
-</section>
-
-<!-- ===== なぜ認定試験を受けるのか ===== -->
-<section class="s s-white" id="exam">
-  <div class="wrap">
-    <div class="head"><span class="label">そもそも</span>
-      <h2>なぜ、認定試験を受けるのか</h2></div>
+    <div class="head"><h2>ドリルの中身</h2></div>
     <div class="photo"><img src="img/stock/photo-1637689113621-73951984fcc1.jpg" alt="窓の光が差す木の机に、ノートとペン" loading="lazy"></div>
-    <p>資格がなくても、オーガニックを伝えることはできます。実際、すでに仕事や活動の中で伝えている方もたくさんいます。</p>
-    <p>だから私は、<span class="nw">「資格がないとダメです」</span>とは思っていません。</p>
-    <div class="punch">ただ、学んだことと、<br>突然聞かれて根拠まで<br>自分の言葉で話せることは、<br><span class="hl">同じではない</span>んですよね。</div>
-    <ol class="ncards">
-      <li>認定試験は、これまで学んできたことがどこまで自分のものになっているのかを、一度確かめる機会です。</li>
-      <li>合格すると、認定証をお渡しします。認定試験で一定の基準を満たしたことを、形として示せるようになります。</li>
-      <li>さらに教える立場へ進みたい方には、2027年に始まる地域認定講師講座のご案内もあります。</li>
-    </ol>
-    <p class="c">受けるかどうかは、あなた自身が決めてください。</p>
-    <div class="card survey">
-      <h3>先日、認定試験を受けた12人に、<br>受けた理由を聞いてみました</h3>
-      <div class="bars">
-        <div class="bar"><div class="lb">知識をきちんと身につけたかった<b>9人</b></div><div class="tr"><i style="width:75%"></i></div></div>
-        <div class="bar"><div class="lb">どのくらい理解できているか確かめたかった<b>7人</b></div><div class="tr"><i style="width:58%"></i></div></div>
-        <div class="bar"><div class="lb">まず一度挑戦してみようと思った<b>7人</b></div><div class="tr"><i style="width:58%"></i></div></div>
-        <div class="bar"><div class="lb">資格として形に残したかった<b>4人</b></div><div class="tr"><i style="width:33%"></i></div></div>
-      </div>
-      <p class="c" style="margin-bottom:6px">そして、<span class="nw">「初</span>めての人が受けてみようと思えるこ<span class="nw">と」</span>で<br>いちばん多かったのは…</p>
-      <div class="bars" style="margin-top:6px"><div class="bar top"><div class="lb">確認問題で少しずつ理解度を確かめられること<b>9人</b></div><div class="tr"><i style="width:75%"></i></div></div></div>
-      <p class="punch-s">このドリルは、<br>まさにそのために作っています。</p>
-    </div>
+    <ul class="specs">
+      <li><b>問題：</b>全130問</li>
+      <li><b>出題：</b>オーガニック専門家コースの全21講座から</li>
+      <li><b>使える期間：</b><span class="hl">お申し込みから1年間</span>（2026年11月にお申し込みの場合、2027年4月・8月の試験にも使えます）</li>
+      <li><b>使い方：</b>スマホで。いつもの動画視聴ポータルに、メールアドレスと6桁のコードでログイン</li>
+      <li><b>ついていないもの：</b>授業・個別の質問対応（ドリルだけの商品です）</li>
+      <li><b>必要なもの：</b>講座の動画とスライドが見られること</li>
+      <li class="plain"><b>8週間 試験対策講座を受けている方は、すでに使えるので購入は不要です</b></li>
+      <li class="plain">認定試験のお申し込みは、このドリルとは別です（12月の試験は12月13日23時59分まで）</li>
+    </ul>
   </div>
 </section>
 
-<!-- ===== 「なんで？」に、自分の言葉で ===== -->
-<section class="s s-cream" id="future">
+<!-- ===== 画面9 あなたのペースで ===== -->
+<section class="s s-orange" id="pace">
   <div class="wrap">
-    <div class="head"><span class="label">その先にあるもの</span>
-      <h2><span class="nw">「なんで？」</span>に、<br>自分の言葉で答えられるように</h2></div>
-    <div class="photo"><img src="img/stock/photo-1741271398766-32a52ffd1e4e.jpg" alt="カフェでノートに書く女性" loading="lazy"></div>
-    <p class="c">私が手にしてほしいのは、<br>資格そのものだけではありません。</p>
-    <div class="ba2">
-      <div class="b"><small>お店で、講座で、商品の説明をしているとき</small><span class="nw">「それって、なんでですか？」</span>と聞かれて、<br>一瞬止まって<span class="nw">「たしか……」</span></div>
-      <div class="arr">▼</div>
-      <div class="a"><small>これから</small><span class="nw">「それはね」</span>と<br>自分の言葉で話せる</div>
+    <div class="head"><h2>あなたのペースで</h2></div>
+    <div class="photo"><img src="img/stock/photo-1642543492366-a92039433543.jpg" alt="光の入る机に置いたノートとペン" loading="lazy"></div>
+    <div class="tcards">
+      <div><b>12月の試験に向けて：</b>
+        <p>ログインのご案内が届いた日から、1日5問。全部を通せなくても、<span class="nw">「間違えた」</span><span class="nw">「迷った」</span>を付けた問題から見直せば、<b>自分のつまずき方は見えてきます。</b></p></div>
+      <div><b>2027年の試験に向けて：</b>
+        <p>講座の動画を1つ見たら、<b>その講座の問題を解く。</b></p></div>
     </div>
-    <p class="c"><span class="nw">「きちんと学んだ」</span><wbr><span class="nw">「一度、自分でも確かめた」</span>と、<br><span class="hl">自分自身が納得して<br>オーガニックを扱えること</span>です。</p>
-    <div class="head sub"><h3>IOB認定試験に合格した<br>方たちの声です</h3></div>
+    <p class="c"><b>毎日できなくても大丈夫です。</b><br>続けられる量で。</p>
+  </div>
+</section>
+
+<!-- ===== 画面10 価格とお申し込みのあと ===== -->
+<section class="s s-white" id="price">
+  <div class="wrap">
+    <div class="head"><h2>価格とお申し込みのあと</h2></div>
+    <div class="photo"><img src="img/stock/photo-1510922903530-28ecf3f00362.jpg" alt="ノートとペン、コーヒー" loading="lazy"></div>
+    <div class="prices">
+      <div class="pcard"><div class="rg">日本にお住まいの方：</div><div class="pr">€87<small>（税込・1ユーロ＝177円の場合、約15,399円）</small></div></div>
+      <div class="pcard"><div class="rg">欧州にお住まいの方：</div><div class="pr">€94<small>（税込）</small></div></div>
+    </div>
+    <p class="c"><b>お申し込みのあとは、3つだけです。</b></p>
+    <div class="steps3">
+      <div><span>1</span><p>このページのフォームからお申し込み</p></div>
+      <div><span>2</span><p>Stripe・PayPal・銀行振込のどれかでお支払い</p></div>
+      <div><span>3</span><p>お支払いの確認から24時間以内に、ログインのご案内が届きます。その日から解けます</p></div>
+    </div>
+    <p class="c">このドリルは、合格をお約束するものではありません。<br>試験だからです。</p>
+    <div class="punch">でも、せっかくもう一度受けるなら、<br><span class="tag">自分がどこでつまずく人かを知ってから、</span><br>試験の日を迎えてほしいんです。</div>
+    <a class="cta" href="#apply" data-cta="price">認定試験対策ドリルを申し込む</a>
+    <p class="after-cta">迷っているときは、まずこのページで1問だけ解いてみてください。</p>
+  </div>
+</section>
+
+<!-- ===== 画面11 よくあるご質問 ===== -->
+<section class="s s-white" id="faq">
+  <div class="wrap faq">
+    <div class="head"><span class="label">FAQ</span>
+      <h2>よくあるご質問</h2></div>
+    <div class="photo"><img src="img/stock/photo-1792736945966-d0c23e426648.jpg" alt="布の袋に入った色とりどりの野菜" loading="lazy"></div>
+    <details open><summary>一度試験に落ちています。もう一度受けても大丈夫ですか？</summary><div class="ans">はい、再受験を考えている方にも使っていただけます。一度受けた方だからこそ、全部を勉強し直すより、<span class="nw">「自分はどこで間違えるのか」</span>を見ながら進めてみてください。同じ問題を何度でも解き直せますし、1回目の自分の回答も残ります。<span class="nw">「迷った」</span>と付けた問題だけを、あとから見直すこともできます。</div></details>
+    <details><summary>問題文の日本語を読み違えてしまいます。ドリルで練習できますか？</summary><div class="ans">できます。ドリルでは、本番と違って、<span class="nw">「正しいものに○をつけます」</span>など、問いの向きを問題の下に書いています。その表示も見ながら、<span class="nw">「この問題は</span><wbr><span class="nw">何を聞いているのか」</span>を確かめる練習をしてください。何度も解くうちに、自分がどんな言葉で読み違えやすいのかも見えてきます。</div></details>
+    <details><summary><span class="nw">「すべて選びなさい」</span>の問題で、正しい選択肢まで疑ってしまいます。</summary><div class="ans">試験を受けた方からも、よく聞く悩みです。この試験は、そんなに意地悪な試験ではありません。ドリルでは、選んだ選択肢にも選ばなかった選択肢にも理由が出るので、どこまで疑えばいいかの感覚も、解くうちにつかめてきます。</div></details>
+    <details><summary>資格がなくても、もう仕事でオーガニックを伝えています。それでも受ける意味はありますか？</summary><div class="ans">資格がなくても、伝えることはできます。受験するかどうかは、ご自身で決めてください。そのうえで、認定試験は、これまで学んだことがどこまで自分のものになっているかを一度確かめる機会になります。ドリルは、その確認を少しずつ進めるためのものです。</div></details>
+    <details><summary>何年も前に受講しました。大丈夫ですか？</summary><div class="ans">ドリル自体は利用できます。ただし、解説に出る講座の項目を復習するには、その動画・資料を見られることが必要です。視聴期限が分からない方は、購入前にスクール（school@iob.bio）へお問い合わせください。</div></details>
+    <details><summary>スライドのどこに戻ればいいか分かりません。</summary><div class="ans">間違えた問題には、戻る場所を1か所表示します。講座番号と項目を見て、まずそこだけ見直してください。</div></details>
+    <details><summary>パソコンが苦手です。</summary><div class="ans">スマートフォンから使えます。いつもご覧いただいている動画視聴ポータルサイトに表示されますので、メールアドレスと6桁のコードでログインして、画面上で問題を選んで解いていきます。</div></details>
+    <details><summary>12月に試験を受けなくても使えますか？</summary><div class="ans">はい。ドリルは購入から1年間使えます。認定試験は年3回（2027年は4月・8月・12月開催）ありますので、今回購入すると来年の試験の準備がじっくりできます。</div></details>
+    <details><summary>認定試験と、このドリルの申し込みは別ですか？</summary><div class="ans">別です。このページは、試験対策ドリルのお申し込みページです。認定試験には、別途お申し込みが必要です。お申し込み後の画面でも、認定試験のお申し込みページ（<a href="https://iob.bio/organicexpertcourse/exam-apply.html" data-cta="exam-link" target="_blank" rel="noopener">こちら</a>）をご案内します。</div></details>
+  </div>
+</section>
+
+<!-- ===== 画面12 私がこのドリルを作った理由 ===== -->
+<section class="s s-orange" id="reason-sec">
+  <div class="wrap">
+    <div class="head"><span class="label">レムケなつこ</span>
+      <h2>私がこのドリルを作った理由</h2></div>
+    <div class="photo"><img src="img/stock/photo-1755406119760-b25a39a5ac87.jpg" alt="麻の布の上の柿とかぼちゃ" loading="lazy"></div>
+    <div class="letter">
+      <div class="me"><img src="img/natsuko-portrait.jpg" alt="レムケなつこ"><span><b>レムケなつこ</b>ドイツIOBオーガニックスクール</span></div>
+      <p>このドリルは、8週間 試験対策講座の最初の授業から生まれました。<br><span class="nw">「インプットばっかりじゃ</span><br>ちょっと分からなくなる」。<br>受講生の方からこの声が出て、作ることを決めました。</p>
+      <p>私は大学院にいた2年間、毎日勉強していました。<br>毎日何時間もやる必要はありません。<br><span class="hl">続けられる量を、日々積み重ねていくこと。</span></p>
+      <p>確かな知識は、あなたの中にある<span class="nw">「ちゃんと伝えたい」</span>という想いに、根拠を持たせるためのものです。</p>
+      <p>すべての命が幸せになる仕組みを、自信を持って伝えられる人を増やしたい。<br>講座を見終わったら終わり、にはしたくありません。学んだことを実際に使えるところまで、見ていきたいと思っています。</p>
+      <p class="last"><b>私だったら、何度でも受けます。</b><br>どこからやり直せばいいか分からなければ、まず1問から。それで大丈夫です。</p>
+    </div>
+    <a class="cta" href="#apply" data-cta="reason-end">認定試験対策ドリルを申し込む</a>
+    <p class="after-cta">まだ迷うなら、先に1問だけ。<a href="#try" data-cta="reason-try">このページで解けます</a></p>
+  </div>
+</section>
+
+<!-- ===== 画面13 学んだ先で ===== -->
+<section class="s s-white" id="future">
+  <div class="wrap">
+    <div class="head"><h2>学んだ先で</h2></div>
+    <div class="head"><h3>IOB認定試験に合格した<br>方たちの声です</h3></div>
     <div class="vgrid">
     <div class="vcard">
       <a class="vthumb" href="https://www.youtube.com/watch?v=ah6qDS44X-Q" target="_blank" rel="noopener" data-cta="yt-kawata"><img src="https://img.youtube.com/vi/ah6qDS44X-Q/hqdefault.jpg" alt="川田むつみさんの動画" loading="lazy"><span>▶ 動画で見る</span></a>
@@ -710,88 +700,6 @@
       <img src="img/tour-lounge.jpg" alt="ドイツ研修ツアーの仲間" loading="lazy">
       <div class="wide"><img src="img/hokkaido2026.jpg" alt="北海道での集まり" loading="lazy"></div>
     </div>
-  </div>
-</section>
-
-<!-- ===== 私がこのドリルを作った理由 ===== -->
-<section class="s s-white" id="belief">
-  <div class="wrap">
-    <div class="head"><span class="label">レムケなつこから</span>
-      <h2>私がこのドリルを作った理由</h2></div>
-    <div class="photo"><img src="img/stock/photo-1755406119760-b25a39a5ac87.jpg" alt="麻の布の上の柿とかぼちゃ" loading="lazy"></div>
-    <div class="letter">
-      <div class="me"><img src="img/natsuko-portrait.jpg" alt="レムケなつこ"><span><b>レムケなつこ</b>ドイツIOBオーガニックスクール</span></div>
-      <p>私は大学院にいた2年間、毎日勉強していました。その2年間で、私は本当に変わっていきました。</p>
-      <p>そこで実感したのが、<span class="hl">日々ちょっとでもいいから積み重ねていくことが大事</span>、ということでした。</p>
-      <p>毎日何時間もやる必要はありません。続けられる量でいい。</p>
-      <p>毎日続けるのは、簡単ではないと思います。だから、毎日でなくても使えるように作りました。</p>
-      <p>問題は、全21講座それぞれに数問ずつ。講座の動画を見たら、その講座の問題を解く。それだけで、見たことを確かめながら進められます。</p>
-      <p>試験の前に使うなら、1日5問で26日。約4週間で、130問を一度通せます。</p>
-      <p>1年かけて使うなら、21の講座を一つずつ。終えるころには、全体をもう一度、自分の手でたどっています。</p>
-      <p>確かな知識は、誰かを言い負かすために持つものではありません。あなたの中にある<span class="nw">「ちゃんと伝えたい」</span>という想いに、根拠を持たせるためのものです。</p>
-      <p>関わるすべての命が幸せでいられる仕組みを、自信を持って伝えられる人を増やしたい。</p>
-      <p>そして、講座を見終わったら終わり、にはしたくありません。学んだことを実際に使えるところまで、一緒に見ていきたいと思っています。</p>
-      <p>だから私は、このスクールを<span class="nw">「卒業させないスクール」</span>と呼んでいます😁</p>
-      <p class="sign">レムケなつこ</p>
-    </div>
-  </div>
-</section>
-
-<!-- ===== おすすめの使い方 2つ（2026-11-02夜 本人指示・横山98点） ===== -->
-<section class="s s-yellow" id="timing">
-  <div class="wrap">
-    <div class="head"><span class="label">おすすめの使い方</span>
-      <h2>あなたに合う進め方は、<br>どちら？</h2></div>
-    <div class="photo"><img src="img/stock/photo-1642543492366-a92039433543.jpg" alt="光の入る机に置いたノートとペン" loading="lazy"></div>
-    <div class="tcards">
-      <div><b>A｜12月の試験に向けて、<br>約5週間で進める</b>
-        <p>1日5問ずつで、<br>130問を<span class="nw"><b><span class="hl">約4週間で一通り</span></b>。</span></p>
-        <p>最後の1週間は、<br><span class="nw">「間違えた」</span><span class="nw">「迷った」</span>を<wbr>付けた問題だけに絞って、<br><span class="nw"><b>毎日、2往復</b>します。</span></p>
-        <p class="today">✏️ 今日やること：まず5問解く</p></div>
-      <div><b>B｜4月の試験に向けて、<br>講座と一緒に進める</b>
-        <p>講座の動画を1つ見たら、<br><b><span class="hl">その講座の問題を解く。</span></b><br>これを数か月かけて続けます。</p>
-        <p>全21講座、どの講座にも問題があります。<br>学んだ直後に「私はここまで説明できるかな」と確かめられます。</p>
-        <p class="today">✏️ 今日やること：講座を1つ選んで、その問題まで解く</p></div>
-    </div>
-    <p class="c">ドリルは<b>購入から1年間</b>使えます。<br>2027年も、4月・8月・12月に<br>認定試験が予定されています。<br><b>12月に受験しない方も、</b><br><b>今から講座の復習と一緒に使えます。</b></p>
-    <p class="note">※認定試験のお申し込みは、このドリルとは別です。締切は12月13日（日）23時59分です。</p>
-  </div>
-</section>
-
-<!-- ===== 価格 ===== -->
-<section class="s s-white" id="price">
-  <div class="wrap">
-    <div class="head"><span class="label">価格</span>
-      <h2>価格と、使い始めるまで</h2></div>
-    <div class="photo"><img src="img/stock/photo-1510922903530-28ecf3f00362.jpg" alt="ノートとペン、コーヒー" loading="lazy"></div>
-    <div class="prices">
-      <div class="pcard"><div class="rg">日本にお住まいの方</div><div class="pr">€87</div><div class="yen">1ユーロ＝177円換算の場合、約15,399円</div></div>
-      <div class="pcard"><div class="rg">欧州にお住まいの方</div><div class="pr">€94</div></div>
-    </div>
-    <ol class="steps">
-      <li>下のフォームからお申し込み後、Stripe・PayPal・銀行振込のいずれかでお支払いいただきます。</li>
-      <li>お支払いを確認してから24時間以内に、ログインのご案内をお送りします。</li>
-      <li>メールアドレスと6桁のコードでログインしたら、その日から問題を解けます。</li>
-    </ol>
-    <p class="small">このドリルは、認定試験の合格をお約束するものではありません。問題を繰り返し解きながら、知識の曖昧なところ、読み違えやすいところ、自分が迷いやすいところを見つけて、理由まで確認しながら復習するためのものです。</p>
-  </div>
-</section>
-
-<!-- ===== FAQ ===== -->
-<section class="s s-cream" id="faq">
-  <div class="wrap faq">
-    <div class="head"><span class="label">FAQ</span>
-      <h2>よくあるご質問</h2></div>
-    <div class="photo"><img src="img/stock/photo-1792736945966-d0c23e426648.jpg" alt="布の袋に入った色とりどりの野菜" loading="lazy"></div>
-    <details open><summary>一度試験に落ちています。もう一度受けても大丈夫ですか？</summary><div class="ans">はい、再受験を考えている方にも使っていただけます。一度受けた方だからこそ、全部を勉強し直すより、<span class="nw">「自分はどこで間違えるのか」</span>を見ながら進めてみてください。同じ問題を何度でも解き直せますし、1回目の自分の回答も残ります。<span class="nw">「迷った」</span>と付けた問題だけを、あとから見直すこともできます。</div></details>
-    <details><summary>問題文の日本語を読み違えてしまいます。ドリルで練習できますか？</summary><div class="ans">できます。ドリルでは、本番と違って、<span class="nw">「正しいものに○をつけます」</span>など、問いの向きを問題の下に書いています。その表示も見ながら、<span class="nw">「この問題は</span><wbr><span class="nw">何を聞いているのか」</span>を確かめる練習をしてください。何度も解くうちに、自分がどんな言葉で読み違えやすいのかも見えてきます。</div></details>
-    <details><summary><span class="nw">「すべて選びなさい」</span>の問題で、正しい選択肢まで疑ってしまいます。</summary><div class="ans">試験を受けた方からも、よく聞く悩みです。この試験は、そんなに意地悪な試験ではありません。ドリルでは、選んだ選択肢にも選ばなかった選択肢にも理由が出るので、どこまで疑えばいいかの感覚も、解くうちにつかめてきます。</div></details>
-    <details><summary>資格がなくても、もう仕事でオーガニックを伝えています。それでも受ける意味はありますか？</summary><div class="ans">資格がなくても、伝えることはできます。受験するかどうかは、ご自身で決めてください。そのうえで、認定試験は、これまで学んだことがどこまで自分のものになっているかを一度確かめる機会になります。ドリルは、その確認を少しずつ進めるためのものです。</div></details>
-    <details><summary>何年も前に受講しました。大丈夫ですか？</summary><div class="ans">ドリル自体は利用できます。ただし、解説に出る講座の項目を復習するには、その動画・資料を見られることが必要です。視聴期限が分からない方は、購入前にスクール（school@iob.bio）へお問い合わせください。</div></details>
-    <details><summary>スライドのどこに戻ればいいか分かりません。</summary><div class="ans">間違えた問題には、戻る場所を1か所表示します。講座番号と項目を見て、まずそこだけ見直してください。</div></details>
-    <details><summary>パソコンが苦手です。</summary><div class="ans">スマートフォンから使えます。いつもご覧いただいている動画視聴ポータルサイトに表示されますので、メールアドレスと6桁のコードでログインして、画面上で問題を選んで解いていきます。</div></details>
-    <details><summary>12月に試験を受けなくても使えますか？</summary><div class="ans">はい。ドリルは購入から1年間使えます。認定試験は年3回（2027年は4月・8月・12月開催）ありますので、今回購入すると来年の試験の準備がじっくりできます。</div></details>
-    <details><summary>認定試験と、このドリルの申し込みは別ですか？</summary><div class="ans">別です。このページは、試験対策ドリルのお申し込みページです。認定試験には、別途お申し込みが必要です。お申し込み後の画面でも、認定試験のお申し込みページ（<a href="https://iob.bio/organicexpertcourse/exam-apply.html" data-cta="exam-link" target="_blank" rel="noopener">こちら</a>）をご案内します。</div></details>
   </div>
 </section>
 
@@ -861,7 +769,7 @@
   </div>
 </section>
 
-<div id="stickyCta"><a href="#apply" data-cta="sticky">毎晩5問で確かめる（お申し込み）</a></div>
+<div id="stickyCta"><a href="#apply" data-cta="sticky">認定試験対策ドリルを申し込む</a></div>
 <footer><div>© <span id="y"></span> Institut für Organic Business GmbH</div><div style="margin-top:4px;font-size:11px">一部の写真：Unsplash</div></footer>
 
 <script>
