@@ -316,6 +316,14 @@
   ul.qcards{list-style:none;margin:0 0 10px;display:grid;gap:12px;}
   ul.qcards li{position:relative;background:#fff;border:1px solid var(--tan-line);border-radius:14px;padding:16px 16px 16px 54px;font-size:15.5px;line-height:1.8;color:var(--brown);box-shadow:0 2px 10px rgba(61,42,30,.05);}
   ul.qcards li::before{content:"？";position:absolute;left:14px;top:16px;width:28px;height:28px;border-radius:50%;background:var(--orange);color:#fff;font-weight:900;text-align:center;line-height:28px;font-size:14px;}
+  .tcard{background:#fff;border:1px solid var(--tan-line);border-radius:18px;padding:22px 20px 20px;margin:24px 0 30px;box-shadow:0 4px 16px rgba(61,42,30,.07);}
+  .tcard .tc-head{display:flex;align-items:center;gap:14px;margin-bottom:14px;}
+  .tcard .tc-head img{width:84px;height:84px;border-radius:50%;object-fit:cover;flex:none;}
+  .tcard .tc-tag{display:inline-block;font-size:11.5px;font-weight:700;color:#fff;background:var(--orange);border-radius:999px;padding:2px 10px;margin-bottom:4px;}
+  .tcard .tc-name{font-size:13.5px;line-height:1.6;color:var(--brown);font-weight:700;}
+  .tcard p{font-size:15.5px;line-height:1.9;color:var(--brown);margin:0 0 12px;}
+  .tcard p:last-of-type{margin-bottom:0;}
+  .tcard .tc-note{font-size:12px;color:var(--brown-mid);margin-top:12px;}
   .voices{display:grid;gap:16px;margin:28px 0 34px;}
   .voice{display:flex;align-items:flex-start;gap:10px;}
   .voice.r{flex-direction:row-reverse;}
@@ -561,7 +569,20 @@
 <section class="s s-white" id="voices-used">
   <div class="wrap">
     <div class="head"><h2>使った受講生の声</h2></div>
-    <div class="photo"><img src="img/stock/photo-1456324504439-367cee3b3c32.jpg" alt="ノートに書き込む手元" loading="lazy"></div>
+    <div class="tcard">
+      <div class="tc-head">
+        <img src="img/voice/kamizuru.jpg" alt="上鶴恵子さん" loading="lazy" width="84" height="84">
+        <div><span class="tc-tag">再受験で合格・ドリルのみ利用</span><div class="tc-name">Natural &amp; Ecology SEN オーナー<br>上鶴恵子さん</div></div>
+      </div>
+      <p>お店の経営や地域の活動があって、試験勉強の時間がなかなか取れませんでした。</p>
+      <p>次は必ず合格したい。でも、8週間の講座に出る時間は取れない。だから、<span class="hl">ドリルだけを申し込みました。</span></p>
+      <p>使ったのは、東京や大阪へ移動する間や、娘の学祭で大阪に行った夜など、空いた時間です。そこでまとめて解きました。</p>
+      <p>解いてみると、うろ覚えの所がはっきり分かります。<span class="hl">そこだけ動画に戻って見直しました。</span></p>
+      <p>答えは分かっているのに、間違えた問題もたくさんありました。問題文の日本語を、きちんと読めていなかったんです。深読みしすぎないこと。これは試験本番でも役に立ちました。</p>
+      <p>試験と同じ「選ぶ」形なので、問題の出され方に慣れておけます。章ごとに解けるので復習しやすく、試験の直前は間違えた問題だけを見直せます。</p>
+      <p><span class="hl">費用対効果が高いので、ぜひ使ったほうがいいと伝えたいです。</span></p>
+      <p class="tc-note">（アンケートのご回答を、意味を変えずに一部整えています）</p>
+    </div>
     <div class="voices">
       <div class="voice"><i class="av"></i><div class="vb">「テキストが大量なので<br><span class="hl">どこを振り返ったらいいかが<br>書いてる</span>のは<br>とてもありがたいです。」</div></div>
       <div class="voice r"><i class="av"></i><div class="vb">「ドリルを解いて、合ってた、はい次、<br>じゃなくって、…合ってた<br>1つ1つの回答がすごく良くって、<br>そこを読んでいくことで、<br>より頭の中に入ってくるなというのを<br>改めて実感しました。」</div></div>
